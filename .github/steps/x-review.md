@@ -12,6 +12,7 @@ Here is a snippet of something you can share:
 - Set clear guidelines for teacher contributions with `CONTRIBUTING.md` and `CODEOWNERS`.
 - Established community standards with a Code of Conduct and structured issue templates.
 - Prepared for the future security challenges by enabling automated scanning and providing safe submission procedures.
+- Learned how Copilot can help automate routine repository follow-up work while still keeping maintainers in control of reviews and merges.
 
 ### What's next?
 

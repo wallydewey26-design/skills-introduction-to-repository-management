@@ -67,6 +67,18 @@ None of us at the high school are professional software developers. Let's enable
 
    <img width="350" alt="image" src="https://github.com/user-attachments/assets/b9d57e7a-f392-4c51-b137-f205a77adb79" />
 
+## ⌨️ Activity: (Optional) Automate follow-up work with Copilot
+
+Now that you've enabled automated security checks, you can also let GitHub Copilot help with the routine follow-up work. Copilot cloud agent can research the repository, plan changes, open pull requests, and help respond to alerts or simple maintenance issues in the background.
+
+1. Review the current backlog for routine issues that are safe to automate, such as documentation cleanups, dependency maintenance, or straightforward bug fixes.
+
+1. When an issue or alert is a good fit, ask Copilot to help directly on GitHub by assigning the issue to Copilot or using `@copilot` on a pull request comment.
+
+1. If your plan includes recurring maintenance, consider setting up a Copilot automation so the agent can start from a schedule or repository event instead of waiting for a person to kick things off manually.
+
+1. Always review the proposed branch, commits, and pull request before merging so you keep human oversight on changes that affect teachers and students.
+
 ## ⌨️ Activity: Provide a safe path for security findings
 
 Now that the automated options are ready, let's create a guide for real-life humans to report any security vulnerabilities they find in a safe way.
