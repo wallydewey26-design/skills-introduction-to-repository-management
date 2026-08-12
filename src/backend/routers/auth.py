@@ -1,4 +1,4 @@
-"""
+approved"""src/backend/routers/auth.py
 Authentication endpoints for the High School Management System API
 """
 
@@ -44,3 +44,9 @@ def check_session(username: str) -> Dict[str, Any]:
         "display_name": teacher["display_name"],
         "role": teacher["role"]
     }
+
+@router.post("/logout")
+def logout(username: str) -> Dict[str, Any]:
+    """Logout a teacher account"""
+    # Logout is idempotent - return success even if user is not found
+    return {"message": f"Successfully logged out {username}"}

@@ -203,7 +203,17 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Logout function
-  function logout() {
+  async function logout() {
+    const username = currentUser ? currentUser.username : null;
+    if (username) {
+      try {
+        await fetch(`/auth/logout?username=${encodeURIComponent(username)}`, {
+          method: "POST",
+        });
+      } catch (error) {
+        console.error("Error during logout:", error);
+      }
+    }
     currentUser = null;
     localStorage.removeItem("currentUser");
     updateAuthUI();
