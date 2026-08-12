@@ -44,3 +44,13 @@ def check_session(username: str) -> Dict[str, Any]:
         "display_name": teacher["display_name"],
         "role": teacher["role"]
     }
+
+@router.post("/logout")
+def logout(username: str) -> Dict[str, Any]:
+    """Logout a teacher account"""
+    teacher = teachers_collection.find_one({"_id": username})
+
+    if not teacher:
+        raise HTTPException(status_code=404, detail="Teacher not found")
+
+    return {"message": f"Successfully logged out {username}"}
