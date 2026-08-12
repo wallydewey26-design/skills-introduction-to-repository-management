@@ -73,7 +73,7 @@ Now that you've enabled automated security checks, you can also let GitHub Copil
 
 1. Review the current backlog for routine issues that are safe to automate, such as documentation cleanups, dependency maintenance, or straightforward bug fixes.
 
-1. When an issue or alert is a good fit, ask Copilot to help from GitHub by assigning the issue to Copilot or using `@copilot` on a pull request comment.
+1. When an issue or alert is a good fit, ask Copilot to help directly on GitHub by assigning the issue to Copilot or using `@copilot` on a pull request comment.
 
 1. If your plan includes recurring maintenance, consider setting up a Copilot automation so the agent can start from a schedule or repository event instead of waiting for a person to kick things off manually.
 
