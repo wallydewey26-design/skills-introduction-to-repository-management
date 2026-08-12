@@ -1,4 +1,4 @@
-approved"""
+approved"""src/backend/routers/auth.py
 Authentication endpoints for the High School Management System API
 """
 
