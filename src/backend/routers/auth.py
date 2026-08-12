@@ -48,9 +48,5 @@ def check_session(username: str) -> Dict[str, Any]:
 @router.post("/logout")
 def logout(username: str) -> Dict[str, Any]:
     """Logout a teacher account"""
-    teacher = teachers_collection.find_one({"_id": username})
-
-    if not teacher:
-        raise HTTPException(status_code=404, detail="Teacher not found")
-
+    # Logout is idempotent - return success even if user is not found
     return {"message": f"Successfully logged out {username}"}
